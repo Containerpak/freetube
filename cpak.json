@@ -4,7 +4,7 @@
   "name": "FreeTube",
   "description": "Private YouTube desktop client.",
   "version": "0.25.2-beta",
-  "image": "ghcr.io/containerpak/freetube@sha256:daedad5f3ab0860701576fa41d7bdb079f7914304cba74fd24b422ad8e3d8b58",
+  "image": "ghcr.io/containerpak/freetube@sha256:3dc58670d5de6e09d08383d976d0c909a005b904a6382c60924fe870d3ec5bbf",
   "binaries": [
     "/usr/bin/freetube"
   ],
